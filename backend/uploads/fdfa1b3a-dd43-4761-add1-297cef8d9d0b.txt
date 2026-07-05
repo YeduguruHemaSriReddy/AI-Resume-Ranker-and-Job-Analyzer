@@ -1,0 +1,4 @@
+Name: Ravi Kumar
+Skills: React.js, Node.js, Express.js, MongoDB, Git, AWS, Docker
+Experience: 2 years building full stack applications
+Education: B.Tech in CSE

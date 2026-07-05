@@ -1,0 +1,27 @@
+# Environment files
+.env
+
+# Node.js
+node_modules/
+build/
+coverage/
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Emergent AI
+.emergent/
